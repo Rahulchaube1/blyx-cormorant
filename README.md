@@ -6,6 +6,9 @@ Separate variation in packet delivery from a constant difference between clocks.
 
 Absolute one-way delay depends on clock alignment. Changes in transit can still reveal jitter when the clock offset is stable. [IETF RFC 3550, interarrival jitter](https://www.rfc-editor.org/rfc/rfc3550.html#appendix-A.8)
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-cormorant](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-cormorant.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-cormorant)
+
 ## Editor extension
 
 Install **RahulChaube.blyx-cormorant** to run the worked example and use the framework’s function completions in a Blyx file. Open an empty `.blyx` file, enter `blyx-cormorant-demo`, then choose **Blyx: Run File**. [Editor downloads](https://www.blyx-lang.space/packages/cormorant#editor) · [Download the extension](https://github.com/Rahulchaube1/blyxxxx/releases/download/framework-editors-v0.1.0/blyx-cormorant-0.1.0.vsix) · [Starter with framework source](https://github.com/Rahulchaube1/blyxxxx/releases/download/framework-editors-v0.1.0/blyx-cormorant-starter-0.1.0.zip)
