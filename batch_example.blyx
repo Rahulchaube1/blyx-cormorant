@@ -1,0 +1,7 @@
+use batch;
+
+fn main() {
+    println!(cormorant_batch_header());
+    println!(cormorant_batch_record("0,16\t100,148\t0.0"));
+    println!(cormorant_batch_record("0,10\t3,13\t0.0"));
+}
