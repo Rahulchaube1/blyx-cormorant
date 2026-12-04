@@ -1,0 +1,11 @@
+use std::cli;
+use std::text;
+use window;
+use batch;
+
+fn main() {
+    let binding = cormorant_bind_columns("trace_id\tinitial\tarrived\tsent");
+    let result = cormorant_bound_record(binding, "request-42\t0.0\t100,148\t0,16");
+    println!("Bound result");
+    println!(result);
+}
